@@ -1,0 +1,17 @@
+Modèle,Dataset,F1-Score
+RandomForest,X_chi2_selected,0.9136635707756661
+RandomForest,X_rfe_lr_selected,0.8953830201531414
+RandomForest,X_rfe_rf_selected,0.9078580435917836
+RandomForest,X_factor_transformation,0.8588010276310051
+LogisticRegression,X_chi2_selected,0.8782067104609546
+LogisticRegression,X_rfe_lr_selected,0.889637215704267
+LogisticRegression,X_rfe_rf_selected,0.8748659561842672
+LogisticRegression,X_factor_transformation,0.8321256765600007
+XGBoost,X_chi2_selected,0.909302838326516
+XGBoost,X_rfe_lr_selected,0.9001435947083655
+XGBoost,X_rfe_rf_selected,0.9113475857076108
+XGBoost,X_factor_transformation,0.8709512592060914
+LightGBM,X_chi2_selected,0.9079939334017011
+LightGBM,X_rfe_lr_selected,0.9044021413842385
+LightGBM,X_rfe_rf_selected,0.9126344458585125
+LightGBM,X_factor_transformation,0.8733071446882189
