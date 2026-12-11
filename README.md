@@ -7,25 +7,15 @@ This project implements machine learning models to detect online advertisements 
 ## Project Structure
 
 ```
-
 ├── data/                      # Data files (not tracked in git)
-
 │   ├── data_train.csv        # Training dataset
-
 │   ├── data_test.csv         # Testing dataset
-
 │   └── processed/            # Processed data files
-
 ├── models/                    # Saved model files (not tracked in git)
-
 │   ├── best_model_lgbm.joblib
-
 │   ├── best_model_rf.joblib
-
 │   └── best_model_xgb.joblib
-
 └── predictions/              # Model predictions output
-
 ```
 
 ## Models Implemented
